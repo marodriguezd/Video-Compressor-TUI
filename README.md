@@ -1,5 +1,12 @@
 # Video Compressor TUI
 
+> [!IMPORTANT]
+> **This repository is archived.** The compressor was merged into the
+> **VideoSuite TUI** suite (formerly Video-Slice-TUI) in its 0.2.0 release,
+> where it lives on as the Compressor tool alongside Clipper, Splitter and
+> Merger: https://github.com/marodriguezd/VideoSuite-TUI
+> Please use that repository — this one is kept read-only for history.
+
 `Video Compressor TUI` is a terminal UI (Textual) focused on **batch video/audio compression and conversion** powered by FFmpeg.
 
 ## What this first design includes
